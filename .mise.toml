@@ -2,7 +2,7 @@
 rust = "1.100.1"
 node = "26.14.0"
 "cargo:tauri-cli" = "2.13.0"
-"cargo:cargo-llvm-cov" = "0.9.3"
+"cargo:cargo-llvm-cov" = "0.9.4"
 
 [tasks.dev]
 description = "Run Tauri app in development mode"
